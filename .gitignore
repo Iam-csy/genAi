@@ -1,0 +1,23 @@
+
+
+# Client
+client/node_modules/
+
+# Server
+server/node_modules/
+server/.env
+
+# Build folders
+client/dist/
+server/dist/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
